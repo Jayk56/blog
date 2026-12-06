@@ -3,5 +3,6 @@
   "version": 1,
   "repository": "Jayk56/blog",
   "branch": "main",
-  "format": "hugo-page-bundle"
+  "format": "hugo-page-bundle",
+  "site": "https://jkerschner.com"
 }
