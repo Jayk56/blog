@@ -1,5 +1,6 @@
 +++
 title = "From MLA to Fused Kernels - \"What I learned in my quest for fast local models.\""
+description = "Why my MLA experiment failed in Hermes and how a 4-bit KV cache and a custom fused kernel helped Inkling 2 Mini reach 31 tokens per second on my M5 Max."
 date = 2026-12-08T20:14:40.634Z
 draft = false
 slug = "from-mla-to-fused-kernels-what-i-learned-on-my-quest-for-fast-local-models"
@@ -48,4 +49,4 @@ This current version uses a 4bit quant of older KV entries similar to the one de
 
 This was developed with a much different team make up, and I look forward to sharing that in the coming week. For now, feel free to reach out if you have any questions, improvements, or want to compare notes. Ciao! 
 
-<span hidden data-thought-pocket-revision="bcee6c55caa9f0cc164113bd2e3e6f1335f5cd4680d50210767a4ab6b193c359"></span>
+<span hidden data-thought-pocket-revision="9cb7252ed3453827c7d534ce75ecb3ee4302880c5ae803fbe48d0597b3edc639"></span>
