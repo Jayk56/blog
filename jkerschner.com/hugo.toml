@@ -4,6 +4,7 @@ title = 'Jay Kerschner'
 theme = 'wholelattesyntax'
 
 [params]
+  description = "Jay Kerschner, a DevOps and SRE engineer, writes about AI coding tools, fast local models and automation, and helps businesses ship software reliably."
   email = "contact@jkerschner.com"
   bluesky_url = "https://bsky.app/profile/jayk56.bsky.social"
   linkedin_url = "https://www.linkedin.com/in/jlkerschner97/"

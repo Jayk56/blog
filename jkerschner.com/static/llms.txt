@@ -1,0 +1,15 @@
+# Jay Kerschner
+
+> Jay Kerschner is a DevOps and SRE engineer who helps small and midsize businesses ship software reliably and put AI to work, through Kerschner Consulting. This blog covers hands-on experiments with AI coding tools, fast local models and automation.
+
+## Work with me
+
+- [Contact](https://jkerschner.com/contact/): consulting on deployment pipelines, reliability and AI-assisted development
+
+## Posts
+
+- [From MLA to Fused Kernels](https://jkerschner.com/posts/from-mla-to-fused-kernels-what-i-learned-on-my-quest-for-fast-local-models/): speeding up a local model on a Mac with KV cache compression and a custom kernel
+- [The first post from Thought Pocket](https://jkerschner.com/posts/the-first-post-from-thought-pocket/): introducing Thought Pocket, the writing tool behind newer posts
+- [Building a Blog Pipeline with Claude Code and Voice Memos](https://jkerschner.com/posts/cowork-blog-automation/): voice memos to transcripts to outlines with ElevenLabs Scribe and Claude
+- [Codex App: First Impressions](https://jkerschner.com/posts/codex-first-impressions/): the Codex desktop app compared with the Codex CLI
+- [o4-mini and Gemini 2.5 Pro Can Ace Aider's Polyglot Benchmark](https://jkerschner.com/posts/aider-polyglot-saturated/): why multi-attempt scores suggest the benchmark is nearly saturated

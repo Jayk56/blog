@@ -3,7 +3,7 @@
 title = 'Codex App - First Impressions'
 date = 2026-02-02T21:19:06Z
 draft = false
-
+description = "First impressions of the Codex desktop app from a heavy Codex CLI user: threads, projects, worktrees, skills, Automations and why I haven't fully switched."
 +++
 
 ## Intro

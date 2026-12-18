@@ -4,6 +4,7 @@ publishDate = 2025-05-10T02:00:00Z
 date = 2025-05-10T02:00:00Z
 draft = false
 summary = "Aider's programming benchmark may be getting saturated again - now what?"
+description = "o4-mini and Gemini 2.5 Pro score over 90% on Aider's polyglot benchmark given more attempts. What that says about saturation and practical coding agents."
 +++
 
 ---

@@ -2,6 +2,7 @@
 title = 'Building a Blog Pipeline with Claude Code and Voice Memos'
 date = 2026-02-08T02:30:38.640Z
 tags = ["ai", "claude cowork", "automation", "blogging", "workflow"]
+description = "How I turned iPhone voice memos into blog outlines with ElevenLabs Scribe and Claude, plus a custom draft editor and what still slows the pipeline down."
 +++
 
 So, I built a pipeline yesterday for my blog and I want to share the process. You might be wondering why I need a 'pipeline for my blog', wouldn't I just write posts as I have time? The truth is I can come up with topics that I'd like to talk about faster than I can actually sit down to write them. For the past year I've been trying to get better at going from 'I have an idea' to 'here's a published post about it.' This post is about the system I built to make that easier.
